@@ -52,6 +52,21 @@ strong { font-weight: 600; }
 .honor-list li:first-child { padding-top: 0; }
 .honor-list li:last-child { border-bottom: 0; }
 .honor-list time { flex: 0 0 auto; color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; }
+.pub-list { list-style: none; margin: 0; padding: 0; }
+.pub { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 24px; align-items: start; padding: 18px 0; }
+.pub:first-child { padding-top: 4px; }
+.pub-thumb { display: flex; align-items: center; justify-content: center; aspect-ratio: 5 / 3; padding: 8px; border: 1px solid var(--line); border-radius: 10px; background: #fff; overflow: hidden; }
+.pub-thumb img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.pub-title { margin: 0 0 6px; font-size: 17px; line-height: 1.45; font-weight: 650; }
+.pub-venue { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 0 0 6px !important; color: #535d67; font-size: 14px; }
+.badge { padding: 1px 9px; border-radius: 6px; font-size: 12.5px; font-weight: 600; line-height: 1.7; }
+.badge-report { background: #ecebfa; color: #4b3fa6; border: 1px solid #cfcbf1; }
+.badge-preprint { background: #e7f3ee; color: #2c6b52; border: 1px solid #c4e0d3; }
+.badge-venue { background: #fbe9ec; color: #a3283f; border: 1px solid #f1c6cf; }
+.pub-authors { margin: 0 0 10px !important; font-size: 14.5px; line-height: 1.65; }
+.pub-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 !important; }
+.pub-links a { padding: 2px 14px; border: 1px solid #d9dde1; border-radius: 999px; color: var(--text); font-size: 13px; line-height: 1.8; }
+.pub-links a:hover { border-color: var(--link); color: var(--link); text-decoration: none; }
 .site-footer { max-width: 1056px; margin: 0 auto; padding: 22px 0 32px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
 .site-footer span { margin: 0 8px; }
 
@@ -76,6 +91,8 @@ strong { font-weight: 600; }
   .contact-links { display: flex; flex-wrap: wrap; gap: 4px 20px; clear: both; }
   h2 { font-size: 21px; }
   .honor-list li { flex-wrap: wrap; }
+  .pub { grid-template-columns: 1fr; gap: 12px; }
+  .pub-thumb { max-width: 320px; }
   body { font-size: 15px; }
   .site-footer { margin: 0 22px; }
 }
